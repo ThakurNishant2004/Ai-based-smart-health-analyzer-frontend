@@ -26,10 +26,10 @@ It provides insights such as possible health conditions, early alerts, and recom
 ## 🚀 How to Run Locally
 ```bash
 # Clone the repository
-git clone https://github.com/YourUsername/AI-Smart-Patient-Analyzer.git
+git clone https://github.com/ThakurNishant2004/Ai-based-smart-health-analyzer-frontend.git
 
 # Navigate into the project folder
-cd AI PATIENT DASHBOARD UI
+cd AI Patient Dashboard UI
 
 # Install dependencies
 pip install -r requirements.txt
